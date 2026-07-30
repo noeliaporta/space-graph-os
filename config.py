@@ -1,0 +1,26 @@
+import pygame
+
+# Dimensiones
+WIDTH, HEIGHT = 1280, 720
+DATA_FILE = "space_os_data.json"
+
+# Paleta Neón / Cyberpunk
+DARK_BG = (6, 8, 18)
+CYAN_GLOW = (0, 240, 255)
+PURPLE_GLOW = (180, 50, 255)
+GOLD_NODE = (255, 200, 80)
+GREEN_GLOW = (50, 225, 130)
+ORANGE_GLOW = (255, 120, 30)
+RED_ALERT = (255, 80, 80)
+LINE_COLOR = (30, 70, 120)
+LINE_HIGHLIGHT = (0, 200, 255)
+WHITE = (240, 240, 255)
+GRAY = (120, 130, 150)
+PANEL_BG = (12, 16, 32, 235)
+PANEL_BORDER = (0, 180, 220)
+TITLEBAR_BG = (10, 14, 26)
+
+# Limites de zoom
+MIN_ZOOM = 0.3
+MAX_ZOOM = 2.0
+ZOOM_SPEED = 0.1

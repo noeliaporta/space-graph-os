@@ -217,8 +217,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Datos persistentes del usuario
-space_os_data.json
-
 # Ejecutables finales
 *.exe
